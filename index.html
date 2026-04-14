@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portal de Comunicaciones</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="contenedor-header">
+            <h1>Portal de Comunicaciones</h1>
+            <p>Evidencia de Formación - Trimestre 1</p>
+        </div>
+    </header>
+
+    <main class="contenedor-principal">
+        <section id="introduccion" class="tarjeta-destacada">
+            <h2>¿Qué es la comunicación para mí?</h2>
+            <p>Creo que la comunicación es el puente que usamos para conectar con los demás. No es solo hablar; es asegurarnos de que lo que pensamos y sentimos llegue correctamente a otra persona, y también saber escuchar lo que ellos nos quieren decir. Sin ella, no podríamos vivir en sociedad.</p>
+        </section>
+
+        <section id="temas">
+            <h2>Temas Vistos (Haz clic en cada título)</h2>
+            
+            <div class="contenedor-acordeon">
+                <div class="item-acordeon">
+                    <div class="cabecera-acordeon" onclick="toggleAcordeon(this)">
+                        <h3>1. Kinesis - EMOTIVA</h3>
+                        <span class="icono">+</span>
+                    </div>
+                    <div class="contenido-acordeon">
+                        <p>Son todos los movimientos que hacemos con nuestro cuerpo y las posturas que tomamos. Esto muestra directamente cómo nos sentimos (por ejemplo, estar de brazos cruzados puede mostrar cerrazón o enfado).</p>
+                    </div>
+                </div>
+
+                <div class="item-acordeon">
+                    <div class="cabecera-acordeon" onclick="toggleAcordeon(this)">
+                        <h3>2. Microexpresiones - REFERENCIAL</h3>
+                        <span class="icono">+</span>
+                    </div>
+                    <div class="contenido-acordeon">
+                        <p>Son gestos súper rápidos en la cara que duran una fracción de segundo. Son casi imposibles de controlar y revelan la emoción real que una persona está sintiendo en ese momento, aunque intente ocultarla.</p>
+                    </div>
+                </div>
+
+                <div class="item-acordeon">
+                    <div class="cabecera-acordeon" onclick="toggleAcordeon(this)">
+                        <h3>3. Proxemia - APELATIVA</h3>
+                        <span class="icono">+</span>
+                    </div>
+                    <div class="contenido-acordeon">
+                        <p>Es el manejo de nuestro espacio personal. Dependiendo de la confianza que tengamos con alguien, nos acercamos o nos alejamos. Invadir el espacio de alguien puede hacerle sentir incómodo.</p>
+                    </div>
+                </div>
+
+                <div class="item-acordeon">
+                    <div class="cabecera-acordeon" onclick="toggleAcordeon(this)">
+                        <h3>4. Paralenguaje - FÁTICA</h3>
+                        <span class="icono">+</span>
+                    </div>
+                    <div class="contenido-acordeon">
+                        <p>No tiene que ver con *qué* decimos, sino con *cómo* lo decimos. Incluye el tono de voz (feliz, triste), el volumen (alto, bajo), la velocidad al hablar y las pausas o silencios.</p>
+                    </div>
+                </div>
+
+                <div class="item-acordeon">
+                    <div class="cabecera-acordeon" onclick="toggleAcordeon(this)">
+                        <h3>5. Emblemas y Ademanes - METALINGUÍSTICA</h3>
+                        <span class="icono">+</span>
+                    </div>
+                    <div class="contenido-acordeon">
+                        <p>Son gestos que hacemos, sobre todo con las manos, que tienen un significado muy claro para todos. Por ejemplo, hacer el signo de "OK" o saludar con la mano sin decir nada.</p>
+                    </div>
+                </div>
+
+                <div class="item-acordeon">
+                    <div class="cabecera-acordeon" onclick="toggleAcordeon(this)">
+                        <h3>6. Entorno Social - POÉTICA</h3>
+                        <span class="icono">+</span>
+                    </div>
+                    <div class="contenido-acordeon">
+                        <p>Es la comunicación no verbal que depende de la sociedad. Cómo nos vestimos para una ocasión, cómo nos saludamos (un beso, un apretón de manos) y las reglas de protocolo que seguimos en un grupo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reto">
+            <h2>Reflexión sobre el Reto: Tipos de Comunicación</h2>
+            <div class="caja-reflexion">
+                <p>Durante el reto, me di cuenta de que mi cuerpo y mi tono de voz a veces contradicen mis palabras. Aprendí que para ser un buen comunicador, debo ser consciente de mis gestos para que el mensaje completo sea coherente y honesto.</p>
+            </div>
+        </section>
+
+        <section id="integrantes">
+            <h2>El Equipo</h2>
+            <div class="contenedor-tarjetas-integrantes">
+                <div class="tarjeta-integrante">
+                    <h3>Juan Daniel Galeano Echavarria
+                    </h3>
+                    <p class="rol">Estudiante ADSO</p>
+                    <p>Me gusta aprender cómo las habilidades blandas, como la comunicación, nos ayudan a programar mejor en equipo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="reflexion-final" class="tarjeta-destacada">
+            <h2>Aprendizaje Significativo del Trimestre</h2>
+            <p>Al terminar este trimestre, me llevo un aprendizaje muy valioso. Antes pensaba que la comunicación era solo para los "vendedores", pero ahora entiendo que en el desarrollo de software es fundamental para entender los requerimientos del cliente y trabajar bien con mis compañeros. He mejorado mucho mi forma de escuchar.</p>
+            <button id="btnFinal" onclick="finalizarPagina()">¡Gracias por la visita!</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
